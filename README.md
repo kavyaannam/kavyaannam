@@ -9,6 +9,13 @@
 
 ---
 
+### GitHub Projects
+
+- [Quarto Portfolio](https://github.com/kavyaannam/kavyaaanam.github.io) — Portfolio website source built with Quarto and custom CSS.
+- [myportfolio](https://github.com/kavyaannam/myportfolio) — Portfolio repository awaiting its first commit.
+
+---
+
 ### Technologies
 
 #### Languages
