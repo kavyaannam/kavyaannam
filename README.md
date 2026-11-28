@@ -1,10 +1,10 @@
 ## Hello! I’m Kavya Annam
 
-- 🔭 I’m currently working on geospatial data pipelines, Databricks lakehouses, and AI-powered analytics.
-- 💼 I’m looking for **Data Engineer roles**.
-- 🌱 I’m currently exploring large language models (LLMs) and retrieval-augmented generation (RAG) for governed enterprise data.
-- 💬 Ask me about PySpark, SQL, Databricks, data quality, and cloud data engineering.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/kavyaannam/)
+- 💼 I’m a **Data Engineer with 6+ years of experience**, open to Data Engineer roles. I build production data pipelines and lakehouses on AWS and Azure using Databricks, PySpark, and SQL.
+- ⚙️ I optimized telecom pipelines processing **5M+ records daily**, improving data freshness by **40%** and reducing ETL failures by **30%**.
+- 🗺️ I built a geospatial lakehouse that integrated data on **2,702 Virginia dams** and identified **244** for priority assessment.
+- 🤖 I built a Text-to-SQL platform that cut reporting from **2–3 days to minutes**. I’m exploring LLMs and RAG for governed data access.
+- 📫 Let’s connect on [LinkedIn](https://www.linkedin.com/in/kavyaannam/).
 <!-- Add a personal fun fact or image here when you have one to share. -->
 
 ---
